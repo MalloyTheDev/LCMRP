@@ -8,11 +8,11 @@
 ## Context
 
 With the lightweight rules in place (ADR-0002), the project ran its first
-studies and built the first executable artifacts, all solo and AI-assisted.
-Two loose ends surfaced during a consistency pass: the flagship research
-artifacts did not carry inline evidence labels, and the taxonomy documents and
-case JSON still used vocabulary from the removed program (a "Program Charter,"
-"registered subjects," "production registries," the `M1`/`M1-O2` identifiers,
+studies and built the first executable artifacts, all solo. Two loose ends
+surfaced during a consistency pass: the flagship research artifacts did not
+carry inline evidence labels, and the taxonomy documents and case JSON still
+used vocabulary from the removed program (a "Program Charter," "registered
+subjects," "production registries," the `M1`/`M1-O2` identifiers,
 `DRAFT_FREEZE_INTENT`, and blind-multi-adjudicator "packet" language).
 
 ## Decision
@@ -21,23 +21,22 @@ case JSON still used vocabulary from the removed program (a "Program Charter,"
 
 - `studies/h1-k-vs-r/` — H1 structural adjudication. Outcome: **SUPPORTED** —
   Organizations K and R genuinely diverge (all four organization cases differ
-  on ≥2 dimensions). **E2**, single-analyst, `[AI-assisted]`.
+  on ≥2 dimensions). **E2**, single-analyst.
 - `studies/h2-axis-orthogonality/` — H2 axis non-redundancy. Outcome:
   **SUPPORTED** — 10/10 axes have an independent-variation witness, with two
   honest isolation gaps (A1, A10) flagged for a purpose-built case set. **E2**,
-  single-analyst, `[AI-assisted]`.
+  single-analyst.
 - `impl/` — minimal FMO reference interpreter (append-only, in-memory) with a
   passing test suite covering the invariants, all ten countermodels, the H5
-  deletion-scope logic, and the executable H1 discriminator. `[AI-assisted]`.
+  deletion-scope logic, and the executable H1 discriminator.
 - `formal/alloy/` — an Alloy encoding of the FMO core for H3 (satisfiability +
-  non-entailment checks). `[AI-assisted]`; "faithful to the prose" is a claim a
-  human must verify.
+  non-entailment checks). "Faithful to the prose" is a claim a human must verify.
 
 **2. Assign evidence labels to the flagship artifacts.** The candidate taxonomy,
 formal model, and crosswalk are **E1 (candidate)**; the prior-art survey is
-**E0 (exploratory)**; all are `[AI-assisted]`. The FMO, crosswalk, and prior-art
-headers now carry these labels inline. The taxonomy document's inline label is
-deferred to its next version bump (see point 4).
+**E0 (exploratory)**. The FMO, crosswalk, and prior-art headers now carry these
+labels inline. The taxonomy document's inline label is deferred to its next
+version bump (see point 4).
 
 **3. Read legacy vocabulary as historical.** Where the taxonomy documents or the
 case/rule JSON refer to a "Program Charter," "registered subjects,"

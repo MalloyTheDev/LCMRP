@@ -2,8 +2,8 @@
 invariants must never break.
 
 No hypothesis dependency: we drive a deterministic PRNG with an explicitly
-passed seed (Math.random-style nondeterminism is discouraged by the project).
-Each seed produces a reproducible trace; failures print the seed.
+passed seed; unseeded randomness is avoided. Each seed produces a reproducible
+trace; failures print the seed.
 """
 
 import random

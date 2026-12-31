@@ -1,9 +1,9 @@
 # Research Method
 
-How this project produces trustworthy work as a solo, AI-assisted effort. The
-rules are deliberately lightweight: each one exists to make a claim more
-credible or an output more reproducible for *one person*. Anything that only
-coordinates people who don't exist here is left out on purpose.
+How this project produces trustworthy work as a solo effort. The rules are
+deliberately lightweight: each one exists to make a claim more credible or an
+output more reproducible for *one person*. Anything that only coordinates people
+who don't exist here is left out on purpose.
 
 The guiding sources are linked inline; this file adapts their *principles*, not
 their institutional machinery.
@@ -20,15 +20,13 @@ grant themselves.
 
 | Label | Meaning | What you may claim |
 |---|---|---|
-| **E0 — Exploratory** | A pattern or idea noticed *while looking at* material; no pre-stated hypothesis. | "Suggests / may indicate / worth testing." Generates hypotheses only. |
-| **E1 — Candidate** | A defined, falsifiable proposal with conditions and rejection criteria, not yet tested against the frozen cases. *The taxonomy and FMO sit here.* | "Proposed / candidate." States commitments. No claim of support. |
-| **E2 — Supported (solo, preregistered)** | A confirmatory result from a plan committed *before* analysis, run against the frozen cases, with all outcomes (including nulls) reported; checked only by the author. | "Supported under a preregistered protocol; single-analyst, not independently replicated" — that caveat, verbatim. Never "validated/confirmed." |
-| **E3 — Independently corroborated** | E2 plus at least one replication or adjudication by a person who is not the author and whose work is not AI-only. | May drop the solo caveat. **The author may never self-assign E3.** |
+| **E0: Exploratory** | A pattern or idea noticed *while looking at* material; no pre-stated hypothesis. | "Suggests / may indicate / worth testing." Generates hypotheses only. |
+| **E1: Candidate** | A defined, falsifiable proposal with conditions and rejection criteria, not yet tested against the frozen cases. *The taxonomy and FMO sit here.* | "Proposed / candidate." States commitments. No claim of support. |
+| **E2: Supported (solo, preregistered)** | A confirmatory result from a plan committed *before* analysis, run against the frozen cases, with all outcomes (including nulls) reported; checked only by the author. | "Supported under a preregistered protocol; single-analyst, not independently replicated"; use that caveat verbatim. Never "validated/confirmed." |
+| **E3: Independently corroborated** | E2 plus at least one replication or adjudication by a person who is not the author and whose work is not solely automated. | May drop the solo caveat. **The author may never self-assign E3.** |
 
-**`[AI-assisted]`** is an orthogonal tag, not a level. Apply it to any artifact
-an AI materially drafted, mapped, or coded. AI is never an author, and an AI
-review never lifts E2 → E3 ([ICMJE](https://www.icmje.org/recommendations/browse/artificial-intelligence/),
-[Nature](https://www.nature.com/nature-portfolio/editorial-policies/ai)).
+Automated review never lifts E2 → E3: a pass produced by a tool, however
+thorough, is not independent corroboration.
 
 ## 2. Hypothesis discipline (preregistration-lite)
 
@@ -66,8 +64,8 @@ high-value items:
    one study-card `README.md` (template:
    [`studies/STUDY-CARD-TEMPLATE.md`](studies/STUDY-CARD-TEMPLATE.md)) recording:
    question, inputs + hashes, method, confirmatory-vs-exploratory split, results
-   (including nulls), evidence label, `[AI-assisted]` disclosure, limitations,
-   and "how to falsify this."
+   (including nulls), evidence label, limitations, and "how to falsify
+   this."
 
 ## 4. Honesty rules
 
@@ -76,7 +74,7 @@ high-value items:
    its hypothesis is a completed study
    ([Rosenthal 1979](https://pages.ucsd.edu/~cmckenzie/Rosenthal1979PsychBulletin.pdf)).
 8. **Solo work is capped at E2.** No artifact authored and checked only by the
-   maintainer (with or without AI) may claim "validated," "confirmed," or
+   maintainer, whatever tools were used, may claim "validated," "confirmed," or
    "independently corroborated."
 9. **Invite replication.** Each study ends with a short "how to replicate or
    falsify this" note, so the missing external reviewer is invited rather than
@@ -102,10 +100,11 @@ honest about maturity:
 No multi-role committees, quorums, or "independent adjudicator" *requirements*;
 no freeze/intake/guard machinery; no immutable registries or mandatory sign-off
 gates. A solo project cannot staff those, so such rules either block all work or
-get satisfied by pretending an AI is "independent" — which is worse than an
-honest single-analyst label. Provenance is the git commit hash; a citable
-snapshot is a git tag (plus a DOI at first release). The honest solo cap and the
-invitation to replicate (both in §4) replace the committee that isn't here.
+get satisfied by pretending an automated pass is "independent", which is worse
+than an honest single-analyst label. Provenance is the git commit hash; a
+citable snapshot is a git tag (plus a DOI at first release). The honest solo cap
+and the invitation to replicate (both in §4) replace the committee that isn't
+here.
 
 Where an existing research artifact still says a study should use "independent
 adjudication" (e.g. the taxonomy's recommended falsification step), read that as

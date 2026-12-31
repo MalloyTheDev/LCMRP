@@ -7,7 +7,7 @@
 
 ## Context
 
-The repository previously carried an extensive AI-generated governance apparatus
+The repository previously carried an extensive governance apparatus
 — multi-role governance with quorums and recusal, a chain of adversarial-review
 records, immutable registries, and study freeze/intake machinery requiring three
 independent human adjudicators. For a solo project this blocked all research
@@ -16,19 +16,18 @@ the actual research content. It was removed.
 
 That left a gap: without *some* discipline, solo research isn't credible either.
 The need was a method sized for one person that still separates planned from
-found, grades evidence honestly, discloses AI assistance, and keeps negative
-results — grounded in real practice rather than invented process.
+found, grades evidence honestly, and keeps negative results, grounded in real
+practice rather than invented process.
 
 ## Decision
 
 Adopt a minimal, evidence-based ruleset:
 
-- **`METHOD.md`** — an E0–E3 evidence-label scheme (with an orthogonal
-  `[AI-assisted]` tag), preregistration-lite before analysis, cheap
-  reproducibility items, honesty rules (retain nulls; cap solo work at E2;
-  invite replication), and a SemVer-0.y versioning rule. Grounded in AsPredicted,
-  the TOP Guidelines, GRADE, Model Cards/Datasheets, the ML Reproducibility
-  Checklist, and ICMJE/Nature AI-disclosure policy.
+- **`METHOD.md`**: an E0–E3 evidence-label scheme, preregistration-lite before
+  analysis, cheap reproducibility items, honesty rules (retain nulls; cap solo
+  work at E2; invite replication), and a SemVer-0.y versioning rule. Grounded in
+  AsPredicted, the TOP Guidelines, GRADE, Model Cards/Datasheets, and the ML
+  Reproducibility Checklist.
 - **`docs/HYPOTHESES.md`** — five falsifiable hypotheses and a recommended first
   experiment, so the project has concrete evidence targets.
 - **`CONTRIBUTING.md`**, **`CHANGELOG.md`**, **`docs/decisions/`** — minimal

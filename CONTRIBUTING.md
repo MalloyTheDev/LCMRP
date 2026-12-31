@@ -24,9 +24,8 @@ process is intentionally minimal.
 - **Real decisions get an ADR.** If a change reflects a decision (adopting,
   rejecting, or superseding an approach), add a short record in
   [`docs/decisions/`](docs/decisions/).
-- **Claims carry evidence labels and disclose AI assistance**, per
-  [`METHOD.md`](METHOD.md). Don't label solo, AI-assisted work as "validated" or
-  "independently corroborated."
+- **Claims carry evidence labels**, per [`METHOD.md`](METHOD.md). Don't label
+  solo work as "validated" or "independently corroborated."
 - **Keep negative and null results.** They're part of the record, not failures
   to hide.
 

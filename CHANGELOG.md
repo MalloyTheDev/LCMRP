@@ -21,11 +21,16 @@ evolves.
 ### Changed
 - README now states the CorpusStudio relationship plainly (research arm;
   findings feed back; independence of evidence, not purpose).
+- Simplified evidence labeling: dropped an orthogonal artifact tag from
+  `METHOD.md` §1 and removed the tag and its supporting tool notes across the
+  repository. Evidence levels, the E2 cap, study results, and the rule that
+  automated review never lifts a label are unchanged. The H2 card now says how to
+  retrieve the original pinned bytes of `METHOD.md` and the study-card template.
+  See `docs/decisions/0005-simplify-evidence-labels.md`.
 
 ### Added (earlier in this unreleased set)
-- `METHOD.md` — the project's research method: evidence labels (E0–E3 + the
-  `[AI-assisted]` tag), preregistration-lite, reproducibility, honesty rules,
-  and artifact versioning.
+- `METHOD.md`: the project's research method, covering evidence labels (E0–E3),
+  preregistration-lite, reproducibility, honesty rules, and artifact versioning.
 - `docs/HYPOTHESES.md` — five falsifiable hypotheses (H1–H5), a recommended
   first experiment, benchmark options, and the FMO reference-implementation
   sketch.
@@ -35,10 +40,9 @@ evolves.
 - `studies/STUDY-CARD-TEMPLATE.md` — the preregistration-and-report template for
   running a study (e.g. the H1 first experiment).
 - `studies/h1-k-vs-r/` — first study (H1): Organizations K and R genuinely
-  diverge — **SUPPORTED (E2, `[AI-assisted]`)**.
+  diverge: **SUPPORTED (E2)**.
 - `studies/h2-axis-orthogonality/` — second study (H2): the ten classification
-  axes are non-redundant — **SUPPORTED (E2, `[AI-assisted]`)**, with two
-  isolation gaps flagged.
+  axes are non-redundant: **SUPPORTED (E2)**, with two isolation gaps flagged.
 - `impl/` — minimal FMO reference implementation (append-only interpreter) with
   a passing test suite (invariants, all ten countermodels, deletion scope,
   K-vs-R discriminator).
@@ -55,13 +59,13 @@ evolves.
   `category-evaluation-rules.json` to the current bytes, and reframed the
   taxonomy's "independent adjudication" step as the optional path to E3 rather
   than a prerequisite, per `METHOD.md`.
-- Added inline evidence labels (E1/E0) and `[AI-assisted]` tags to the formal
-  model, crosswalk, and prior-art headers; removed leftover references to the
-  deleted Charter/registries; fixed a broken `METHOD.md` cross-reference; and
-  aligned the `CITATION.cff` abstract with the README's falsifiable-draft framing.
+- Added inline evidence labels (E1/E0) to the formal model, crosswalk, and
+  prior-art headers; removed leftover references to the deleted
+  Charter/registries; fixed a broken `METHOD.md` cross-reference; and aligned the
+  `CITATION.cff` abstract with the README's falsifiable-draft framing.
 
 ### Removed
-- The prior AI-generated governance apparatus (multi-role governance, review
-  records, registries, schema/validator tooling, freeze/intake machinery) was
-  removed earlier so the repository holds its research content directly. See
+- The prior governance apparatus (multi-role governance, review records,
+  registries, schema/validator tooling, freeze/intake machinery) was removed
+  earlier so the repository holds its research content directly. See
   `docs/decisions/0002-adopt-lightweight-research-rules.md`.

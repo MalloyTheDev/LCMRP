@@ -1,4 +1,4 @@
-# FMO-0.1 minimal reference interpreter `[AI-assisted]`
+# FMO-0.1 minimal reference interpreter
 
 A thin, in-memory, **append-only** interpreter of the FMO-0.1 operation
 contracts (`docs/taxonomy/FORMAL_MEMORY_OBJECT_MODEL_v0.1.md`). Its job is to
@@ -13,8 +13,8 @@ serialization, or application schema.
   `OperationRecord` — including rejected / failed ones (FMO-INV-16). Nothing is
   mutated in place. Lifecycle state is *derived* by folding `StateEvent` records
   (`Engine.object_state`), not stored on a mutable field.
-- **Transaction time = a monotonic counter** (`Engine._tick`). No wall clock /
-  `Date.now` is ever read; `≺` is the counter's order.
+- **Transaction time = a monotonic counter** (`Engine._tick`). No wall clock is
+  ever read; `≺` is the counter's order.
 - **Distinct typed entities** as frozen dataclasses (`fmo/entities.py`): source
   events, candidates, object-versions, provenance assertions, operation records,
   confidence/uncertainty/assessment/conflict records, deletion scopes. Admission
@@ -44,8 +44,8 @@ python -m pytest impl/tests -q
 ```
 
 Latest run: **74 passed**. Property-style tests use a deterministic PRNG with an
-explicitly passed seed (`test_invariants.py`) — no `Math.random`-style
-nondeterminism; a failing seed is reproducible and printed.
+explicitly passed seed (`test_invariants.py`), with no unseeded randomness; a
+failing seed is reproducible and printed.
 
 ## Coverage — honest
 
@@ -108,10 +108,9 @@ diverge (the divergence is not an artifact of always multiplying).
 
 ## Evidence framing
 
-`[AI-assisted]` (AI materially drafted this code and tests). Per
-[`METHOD.md`](../METHOD.md): passing tests **support H3/H5 structurally** — this
-append-only interpreter can express the FMO distinctions, the 16 invariants as
-implemented here, all 10 countermodels, and the K/R discriminator — **but are
+Per [`METHOD.md`](../METHOD.md): passing tests **support H3/H5 structurally**
+(this append-only interpreter can express the FMO distinctions, the 16 invariants
+as implemented here, all 10 countermodels, and the K/R discriminator) **but are
 not empirical validity and cannot self-assign above E2.** Machine-checked
 semantic validity of the FMO core remains the H3 (Alloy/TLA+) obligation. A
 successful test run is not a proof that the natural-language FMO is consistent.

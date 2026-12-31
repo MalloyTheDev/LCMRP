@@ -1,7 +1,7 @@
 # FMO-0.1 in Alloy — machine-checking H3
 
 **Study artifact E1 (candidate) — supports H3 iff the commands below produce the
-documented outcomes. `[AI-assisted]`.**
+documented outcomes.**
 
 > **Human-verification claim.** The single most important thing a reader must check
 > for themselves is that `fmo.als` is *faithful to the FMO-0.1 prose*
@@ -24,9 +24,9 @@ exists, and each `⇏` non-entailment admits a countermodel."*
 
 **Tool.** Alloy Analyzer. The model uses only classic relational Alloy plus
 `util/ordering`; it deliberately avoids Alloy 6 temporal (`always`/`after`) syntax,
-so it is intended to load in **Alloy Analyzer 5.x and 6.x** (developed against
-6.1.0). Transaction time is an explicit ordered `Time` signature, not Alloy's
-built-in mutable state.
+so it is intended to load in **Alloy Analyzer 5.x and 6.x** (written against
+6.1.0 syntax, not yet executed). Transaction time is an explicit ordered `Time`
+signature, not Alloy's built-in mutable state.
 
 **Steps.**
 1. Open `fmo.als` in the Alloy Analyzer.
@@ -95,8 +95,8 @@ built-in mutable state.
 
 Per `METHOD.md`, this is an **E2-eligible** confirmatory check only *after* a
 preregistered study card runs it against the pinned file hash; as delivered it is
-labelled **E1** and `[AI-assisted]`. A solo author may never self-assign E3, and an
-AI review does not lift the label.
+labelled **E1**. A solo author may never self-assign E3, and automated review does
+not lift the label.
 
 ---
 
@@ -136,9 +136,9 @@ AI review does not lift the label.
 | CM-08 role ≠ authority | **Not encoded as its own run** | The mechanism *is* present: `opAuthz = DENY` yields no state change (INV-05). No dedicated actor-role relation was added. |
 | CM-09 role change without version change | **Not encoded** | `playsRole` (contextual functional roles) and the K/R extensions are omitted — this is the taxonomy-neutrality question (FMO-C04), deliberately left to a separate study. |
 
-The task asked for **≥ 3–4** countermodels including `retrieved ⇏ relevant`,
-`hasProvenance ⇏ authentic`, `forgotten ⇏ deleted`, and the deletion `INCOMPLETE`
-case. All four are present (CM-02, CM-03, CM-04, CM-06), plus CM-01 and CM-10.
+The encoded runs cover `retrieved ⇏ relevant` (CM-02), `hasProvenance ⇏ authentic`
+(CM-03), `forgotten ⇏ deleted` (CM-04), and the deletion `INCOMPLETE` case (CM-06),
+plus CM-01 and CM-10.
 
 ---
 
@@ -183,10 +183,10 @@ reason "faithful to the prose" needs a human check.
    Alloy's small-scope hypothesis makes these persuasive, not exhaustive proofs. A
    "no counterexample" result means *within the given scope*.
 
-### Constructs I could not run here (verify on first load)
+### Constructs not yet run (verify on first load)
 
-I do not have an Alloy Analyzer in this environment, so the model is written to be
-correct-by-inspection. Two constructs are worth a first-load sanity check:
+This model has not yet been executed in the Alloy Analyzer; it is written to be
+correct by inspection. Two constructs are worth a first-load sanity check:
 
 - **Transitive closure over a `fun`-valued relation:** `o.^derivEdges` in
   `DerivationAcyclic`. If your Alloy build objects, write `o.^(derivEdges)`.

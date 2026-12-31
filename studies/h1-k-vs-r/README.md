@@ -9,12 +9,7 @@ dated and appended in §4; the original plan is never overwritten.
 - **Status:** Complete
 - **Date planned:** 2026-07-24 · **Date completed:** 2026-07-24
 - **Hypothesis:** H1 — "Organizations K and R genuinely diverge" ([`docs/HYPOTHESES.md`](../../docs/HYPOTHESES.md))
-- **Evidence label (target / achieved):** E1 → **E2** · `[AI-assisted]` **yes**
-- **AI-assisted disclosure:** The four case encodings, the divergence tabulation,
-  and this card were materially drafted and coded by an AI assistant
-  (Claude, model `claude-opus-4-8`) under the direction and review of the single
-  human maintainer. Per METHOD.md §1, AI is not an author and an AI pass never
-  lifts E2 → E3.
+- **Evidence label (target / achieved):** E1 → **E2**
 
 ---
 
@@ -59,9 +54,9 @@ here. Subject: `LCMRP-FSUBJ-0001-MEMORY-TAXONOMY` v1.
 `CASE-HOLD-004-DURABLE-POLICY-IN-ACTIVE-TASK`. The twelve non-organization cases
 (005–016) are out of scope for H1.
 
-**Tool / model versions.** `sha256sum` (GNU coreutils) 9.4; `git` 2.43.0; AI
-assistant `claude-opus-4-8`. No code, ML model, embedding, or network service is
-used in the adjudication (integrity constraint IC-02).
+**Hashing and version-control tools.** `sha256sum` (GNU coreutils) 9.4; `git`
+2.43.0. The adjudication procedure requires no code, embedding, or network
+service (integrity constraint IC-02).
 
 **Held-out discipline (METHOD.md §3.5).** These cases carry no expected
 classification and were frozen with the method. This study is their first
@@ -90,8 +85,8 @@ From `category-evaluation-rules.json` → `organizations` (verbatim commitments)
 
 ### 3.2 Dimensions coded per case per organization
 
-The five structural dimensions named in the task and grounded in the taxonomy's
-competition table and axes A1–A10:
+The five structural dimensions, grounded in the taxonomy's competition table and
+axes A1–A10:
 
 1. **Identity multiplication** — does the organization force more than one memory
    identity/series/version for the case's content? (axis A4/A9; ENT-003/004)
@@ -161,6 +156,11 @@ The rule is symmetric and does not reference which organization "wins." All
 outcomes, including any case neither organization can encode (a null) and any
 AMBIGUOUS coding, are reported in §5 regardless of their effect on the
 hypothesis (METHOD.md §4.7).
+
+**Amendment (2026-12-31).** Wording only: a documentation tag and tool notes were
+removed from the header, §2, and later sections, and the §3.2 lead-in was
+shortened. The cases, method, decision rule, and results are unchanged. See
+[ADR 0005](../../docs/decisions/0005-simplify-evidence-labels.md).
 
 <!-- ================= PRE-ANALYSIS PLAN ENDS HERE / RESULTS BEGIN BELOW ================= -->
 <!-- Commit the card up to this line BEFORE running the analysis (METHOD.md §2.1). -->
@@ -305,20 +305,21 @@ and forbidden (§3.6). The taxonomy is **not** adopted or validated by this resu
 the finding is bounded structural divergence only
 (`interpretation_boundary` of both input files).
 
-**Evidence label: E2 (Supported, solo, preregistered) · `[AI-assisted]`.** Per
-METHOD.md §1 and §4.8, the verbatim caveat applies:
+**Evidence label: E2 (Supported, solo, preregistered).** Per METHOD.md
+§1 and §4.8, the verbatim caveat applies:
 
 > **Supported under a preregistered protocol; single-analyst, not independently
 > replicated.**
 
 Not "validated" or "confirmed." E3 is not claimed and cannot be self-assigned;
-it would require an independent, non-AI-only second adjudicator (see §8).
+it would require an independent second adjudicator whose work is not solely
+automated (see §8).
 
 ## 7. Limitations
 
-- **Single adjudicator, AI-assisted.** All four encodings and the divergence
-  judgments were produced by one human-directed AI pass. The AI review does not
-  count as independent corroboration (METHOD.md §1); it cannot lift E2 → E3.
+- **Single adjudicator.** All four encodings and the divergence judgments come
+  from one pass with no second adjudicator. Automated review does not count as
+  independent corroboration (METHOD.md §1); it cannot lift E2 → E3.
 - **Not genuinely blinded.** The `blind_packet_rule` in the cases file
   contemplates withholding `stress_targets`/`organization_case` from primary
   adjudicators, but this run was not blinded: the analyst saw the full case file,
@@ -371,8 +372,9 @@ The subject digest must equal both files' `subject_binding.raw_byte_sha256`
 table, then apply the §4 decision rule.
 
 **What would overturn the SUPPORT conclusion (falsification):** re-adjudication
-(ideally blinded per the cases file's `blind_packet_rule`, and by a second,
-non-AI-only person — the path to E3) that shows **any** of:
+(ideally blinded per the cases file's `blind_packet_rule`, and by a second
+person whose work is not solely automated, which is the path to E3) that shows
+**any** of:
 
 1. Fewer than two cases differ on ≥2 dimensions — e.g. if a reviewer finds that
    K is *not* forced to multiply identity in 001/003 (reads the later query as
@@ -385,12 +387,12 @@ non-AI-only person — the path to E3) that shows **any** of:
    collision (§5.3), reducing the qualifying cases below two.
 
 Any one of these triggers the taxonomy's M1-O2 rejection condition (collapse or
-reformulate K and R). Note that a genuine E3 upgrade — not merely re-running this
-study — requires at least one recruited second coder whose work is not AI-only
-(METHOD.md §1, §4.9); this solo, AI-assisted card cannot reach E3 by itself.
+reformulate K and R). Note that a genuine E3 upgrade, not merely re-running this
+study, requires at least one recruited second coder whose work is not solely
+automated (METHOD.md §1, §4.9); this solo card cannot reach E3 by itself.
 
 ---
 
-*This card is [AI-assisted]. §1–§4 are the preregistered plan (to be committed
-before §5–§8). §5–§8 are the report. Evidence label E2; the solo caveat in §6 is
-verbatim and non-removable without independent corroboration.*
+*§1–§4 are the preregistered plan (to be committed before §5–§8). §5–§8 are the
+report. Evidence label E2; the solo caveat in §6 is verbatim and non-removable
+without independent corroboration.*

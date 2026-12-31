@@ -10,7 +10,7 @@ at the repository root.
 - **Status:** Planned | Analysis committed | Complete
 - **Date planned:** YYYY-MM-DD · **Date completed:** YYYY-MM-DD
 - **Hypothesis:** <e.g. H1 from docs/HYPOTHESES.md>
-- **Evidence label (target / achieved):** E1 → E2 · `[AI-assisted]` yes/no
+- **Evidence label (target / achieved):** E1 → E2
 
 ## 1. Question
 

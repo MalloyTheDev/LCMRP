@@ -1,6 +1,6 @@
 # M1 Taxonomy-to-FMO Crosswalk Draft v0.1
 
-Status: draft proposal · Version 0.1 · Evidence label: E1 (candidate) · [AI-assisted]
+Status: draft proposal · Version 0.1 · Evidence label: E1 (candidate)
 
 ## Status
 

@@ -10,10 +10,10 @@
 LCMRP began while building CorpusStudio's training/evaluation harness: managing
 memory in a real system surfaced the questions about identity, provenance,
 supersession, authority, and deletion that this project now formalizes. Both
-repositories are maintained by the same person. An earlier AI-generated
-governance layer had declared LCMRP "not a CorpusStudio subsystem" and required
-every mention of CorpusStudio to be quarantined — a firewall that misstated the
-real lineage and has since been removed with the rest of that apparatus.
+repositories are maintained by the same person. An earlier governance
+layer had declared LCMRP "not a CorpusStudio subsystem" and required every
+mention of CorpusStudio to be quarantined, a firewall that misstated the real
+lineage and has since been removed with the rest of that apparatus.
 
 Separately, hypothesis H4 needs an empirical harness (serve a model, run a
 long-memory benchmark, score it). CorpusStudio already has one: a torch-optional

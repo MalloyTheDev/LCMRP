@@ -8,7 +8,7 @@ the **preregistration** (§1–4, committed before the run) and becomes the
 - **Status:** Planned (preregistration committed; run pending on the local GPU)
 - **Date planned:** 2026-07-24 · **Date completed:** —
 - **Hypothesis:** H4-Oracle (a sub-question of H4, below)
-- **Evidence label (target / achieved):** E1 → E2 · `[AI-assisted]`
+- **Evidence label (target / achieved):** E1 → E2
 
 ## 1. Question
 

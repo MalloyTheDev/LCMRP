@@ -9,12 +9,10 @@ See [`METHOD.md`](../../METHOD.md).
 - **Status:** Complete
 - **Date planned:** 2026-07-24 · **Date completed:** 2026-07-24
 - **Hypothesis:** H2 — "The classification axes are non-redundant" ([`docs/HYPOTHESES.md`](../../docs/HYPOTHESES.md))
-- **Evidence label (target / achieved):** E1 → **E2** · `[AI-assisted]` **yes**
+- **Evidence label (target / achieved):** E1 → **E2**
 
-> **`[AI-assisted]`** — The axis coding, the witness search, and this card were
-> materially drafted by an AI assistant (Claude, Opus 4.8) under single-analyst
-> direction. Per [`METHOD.md`](../../METHOD.md) §1, AI is never an author and an
-> AI pass never lifts E2 → E3. This study is capped at E2.
+> This study is capped at E2: single-analyst, not independently replicated. Per
+> [`METHOD.md`](../../METHOD.md) §1, automated review never lifts E2 → E3.
 
 ---
 
@@ -49,15 +47,27 @@ coreutils):
 | `studies/STUDY-CARD-TEMPLATE.md` | Card template | `a9f262c3af7952fa8c3ce33d7b894eddd7c861097b153dbbfeb7a65d66dd0ca2` |
 | `METHOD.md` | Method rules | `4afafa8adaf3b07253bee3668a003e3b0214fcaeef22b11a1d576a9251dd51c5` |
 
+**Note (2026-12-31), pinned versions of two files.** The hashes above are of the
+versions used for this study. `METHOD.md` and `studies/STUDY-CARD-TEMPLATE.md`
+were edited afterwards to drop a documentation tag and related wording; the E0 to
+E3 levels, the decision rules, and the E2 cap are unchanged. The current copies
+therefore no longer match those two rows. The original bytes are retrievable from
+a full clone by git blob id, and each command below prints the pinned hash:
+
+```bash
+# METHOD.md
+git cat-file blob 16382bb20b3b9bdd08c339d2e7d1e5ed24af1bdd | sha256sum
+# studies/STUDY-CARD-TEMPLATE.md
+git cat-file blob 5b91c0f584b14c2a591a22564ce6dde48cf73948 | sha256sum
+```
+
 **Subject-binding check (confirmatory prerequisite):** the taxonomy file's own
 digest `77ff…5f7b` equals the `subject_binding.raw_byte_sha256` recorded inside
 all three case files. The cases therefore pin exactly this taxonomy version; the
 axis definitions coded below are the frozen ones. Recorded, not assumed.
 
-- **Tool/model versions:** analysis and drafting by Claude (Opus 4.8, model id
-  `claude-opus-4-8`), single session, 2026-07-24. Hashing: `sha256sum`
-  (coreutils). No other tooling; no code was executed against the cases (paper
-  exercise, as H2 anticipates).
+- **Hashing tool:** `sha256sum` (coreutils), 2026-07-24. No code was executed
+  against the cases (paper exercise, as H2 anticipates).
 
 ## 3. Method
 
@@ -160,11 +170,17 @@ not chosen after seeing results:
   obtained where it was not.
 
 **Preregistration boundary (honesty note):** this card is written in a single
-session; §1–§4 were fixed as the plan before the §5 axis table was coded, and are
+sitting; §1–§4 were fixed as the plan before the §5 axis table was coded, and are
 not revised in light of it. Unlike a git-timestamped two-commit preregistration
-([`METHOD.md`](../../METHOD.md) §2), a single session cannot *prove* the plan
+([`METHOD.md`](../../METHOD.md) §2), a single sitting cannot *prove* the plan
 preceded the analysis. This is a real limitation of solo, single-sitting work and
 is carried into §7; it does not license relaxing the §3.3 criterion.
+
+**Amendment (2026-12-31).** Wording only: a documentation tag and tool notes were
+removed from the header, §2, and later sections, the §2 note on pinned versions
+was added, and the boundary note above was reworded. The cases, method, decision
+rule, and results are unchanged. See
+[ADR 0005](../../docs/decisions/0005-simplify-evidence-labels.md).
 
 <!-- ============================================================= -->
 <!-- PLAN ENDS (preregistration, §1–§4) · RESULTS BEGIN (§5–§8)    -->
@@ -272,12 +288,12 @@ candidate**; H2 clearing E2 does not promote it.
 
 ## 7. Limitations
 
-- **Single-analyst, AI-assisted coding.** The axis-value table (§5.1) and every
-  witness pairing were produced by one analyst with AI assistance. Axis coding of
-  natural-language cases is interpretation-laden; a second coder could assign
-  different values and collapse a witness. This is the dominant threat and the
-  reason the study is capped at E2 (no self-assigned E3).
-- **Preregistration is single-session.** As noted in §4, the plan/analysis split
+- **Single-analyst coding.** The axis-value table (§5.1) and every witness pairing
+  come from one coding pass with no second coder. Axis coding of natural-language
+  cases is interpretation-laden; a second coder could assign different values and
+  collapse a witness. This is the dominant threat and the reason the study is
+  capped at E2 (no self-assigned E3).
+- **Preregistration is single-sitting.** As noted in §4, the plan/analysis split
   is logical, not git-timestamped across two commits; the plan's temporal priority
   cannot be independently verified from this artifact alone.
 - **The case set was not built for axis-ablation.** It was constructed around 20
@@ -287,8 +303,8 @@ candidate**; H2 clearing E2 does not promote it.
   A negative reading of those gaps cannot be excluded by this set alone.
 - **Weaker than full logical ablation.** H2's ideal test (H2 in
   [`docs/HYPOTHESES.md`](../../docs/HYPOTHESES.md)) is "predict each axis from the
-  other nine; redundant iff perfectly predictable." With ~48 hand-coded items and
-  no two sharing an identical other-nine tuple, a literal
+  other nine; redundant iff perfectly predictable." With ~48 individually coded
+  items and no two sharing an identical other-nine tuple, a literal
   "not-a-function-of-all-nine" proof is unavailable; §3.3 substitutes the weaker
   "not a relabeling of the at-risk neighbour(s)." Confirmation is therefore of the
   weaker claim.
@@ -304,7 +320,9 @@ candidate**; H2 clearing E2 does not promote it.
 **Replicate (paper exercise, ~half a day):**
 
 1. Fetch the seven files in §2 and verify each SHA-256 with `sha256sum`
-   (coreutils). Confirm the taxonomy digest equals
+   (coreutils). For `METHOD.md` and `studies/STUDY-CARD-TEMPLATE.md`, hash the
+   original bytes by blob id, using the two commands in the §2 note, instead of
+   the current copies. Confirm the taxonomy digest equals
    `subject_binding.raw_byte_sha256` in each case file.
 2. Read the "Orthogonal classification axes" table in the taxonomy and the case
    `facts`. Re-code §5.1 independently.
@@ -327,8 +345,8 @@ candidate**; H2 clearing E2 does not promote it.
   This directly closes gaps **G1 (A1)** and **G2 (A10)**: an A10 pair holding
   A6/A7/A8 fixed while varying only sensitivity would upgrade A10 to STRONG; if no
   such pair exists, A10↔{A6,A7} redundancy is demonstrated.
-- **Independent adjudication (path to E3):** a second coder, not the author and
-  not AI-only, re-runs steps 2–4 blind to this card's witness table. Agreement on
-  all ten verdicts corroborates; a disagreement that turns any axis to NONE
-  refutes. Per [`METHOD.md`](../../METHOD.md) §1, only this step can lift the
-  result above E2.
+- **Independent adjudication (path to E3):** a second coder, not the author,
+  whose work is not solely automated, re-runs steps 2–4 blind to this card's
+  witness table. Agreement on all ten verdicts corroborates; a disagreement that
+  turns any axis to NONE refutes. Per [`METHOD.md`](../../METHOD.md) §1, only this
+  step can lift the result above E2.

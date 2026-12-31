@@ -42,8 +42,8 @@ relying on — independence of *evidence*, not of *purpose*.
 
 ## Studies and findings
 
-Solo, AI-assisted, capped at evidence label **E2** (not independently
-replicated). Each is a preregistration-and-report [study card](studies/STUDY-CARD-TEMPLATE.md).
+Solo, capped at evidence label **E2** (not independently replicated). Each is a
+preregistration-and-report [study card](studies/STUDY-CARD-TEMPLATE.md).
 
 - **[H1 — do organizations K and R genuinely diverge?](studies/h1-k-vs-r/)** —
   **SUPPORTED (E2).** All four organization cases force divergence on ≥2
@@ -66,8 +66,7 @@ replicated). Each is a preregistration-and-report [study card](studies/STUDY-CAR
 
 ## How this project works
 
-This is a solo, AI-assisted research effort, and its process is deliberately
-lightweight.
+This is a solo research effort, and its process is deliberately lightweight.
 
 - **[Research method](METHOD.md)** — evidence labels, hypothesis discipline,
   reproducibility, and honesty rules, sized for one person.

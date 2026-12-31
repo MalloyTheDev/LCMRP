@@ -1,6 +1,6 @@
 # M1 Prior Art and Competing Memory Taxonomies
 
-**Status:** literature synthesis — not an adopted taxonomy · Prepared 2026-07-21 · Evidence label: E0 (exploratory) · [AI-assisted]
+**Status:** literature synthesis, not an adopted taxonomy · Prepared 2026-07-21 · Evidence label: E0 (exploratory)
 
 ## Claim and evidence boundary
 

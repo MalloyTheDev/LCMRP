@@ -6,7 +6,7 @@
  *        non-entailments hold".
  *
  * Evidence label: E1 (candidate) -> supports H3 iff the commands below produce the
- *                 documented outcomes.  [AI-assisted].  See README.md.
+ *                 documented outcomes.  See README.md.
  *
  * WARNING (must be human-verified): that this encoding is *faithful to the FMO-0.1
  * prose* is itself a claim, not a checked fact.  Alloy only checks the encoding it
